@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <meta name="theme-color" content="#1c223c">
+  <meta name="theme-color" content="#062e22">
   <meta name="robots" content="noindex,nofollow,noarchive,noimageindex">
   <meta name="referrer" content="no-referrer">
   <title>Gửi chị Trân &amp; Quỳnh • Lá thư đêm Noel</title>
@@ -13,7 +13,7 @@
   <link rel="icon" type="image/webp" href="bells.webp">
   <link rel="preload" href="great-vibes.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="sisters.css">
+  <link rel="stylesheet" href="sisters.css?v=evergreen">
   <script defer src="tree.js"></script>
   <script defer src="card.js"></script>
 </head>
@@ -36,28 +36,11 @@
         <path d="M0-19V19M-5-14 0-10 5-14M-5 14 0 10 5 14" id="twig"/>
         <use href="#twig" transform="rotate(60)"/><use href="#twig" transform="rotate(120)"/>
       </g>
-      <g id="bauble" fill="none" stroke="currentColor" stroke-width="1.15">
-        <path d="M-5-28V-34Q0-37 5-34V-28M-6-31H6"/>
-        <circle r="28"/><circle r="24" stroke-dasharray=".75 4.25" stroke-linecap="round"/>
-        <use href="#snowline"/>
-      </g>
     </defs>
   </svg>
   <div class="world" aria-hidden="true">
     <div class="shade"></div>
     <div id="sky"></div>
-    <svg class="pendant left" viewBox="0 0 144 200">
-      <path stroke="currentColor" fill="none" d="M40 0V112M105 0V65"/>
-      <use href="#bauble" transform="translate(40 147)"/>
-      <use href="#star" width="24" height="34" x="93" y="61"/>
-      <circle cx="40" cy="94" r="2"/>
-    </svg>
-    <svg class="pendant right" viewBox="0 0 144 200">
-      <path stroke="currentColor" fill="none" d="M43 0V114M104 0V44"/>
-      <use href="#bauble" transform="translate(104 79)"/>
-      <use href="#star" width="26" height="35" x="30" y="112"/>
-      <circle cx="43" cy="89" r="2"/>
-    </svg>
     <canvas id="snow"></canvas>
   </div>
   <audio id="pop" src="party.mp3" preload="auto" autoplay loop playsinline></audio>
