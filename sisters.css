@@ -1,0 +1,58 @@
+/* Holiday colors scoped to the second card. */
+:root{--gold:#ffdf9a;--ivory:#fff3d9}
+body{background:#14172b}
+.world{background:radial-gradient(ellipse at 50% 38%,#34365b 0%,#1b2343 54%,#101529 100%)}
+.shade{background:radial-gradient(ellipse at 50% 40%,#20153922,#070b1e77)}
+.pendant{color:#f7d89c;opacity:.82}
+#greeting{font-size:min(8.55vw,11.3vh,128px);line-height:1.36}
+.address{font-size:clamp(1.2rem,min(3.2vh,3.1vw),2rem)}
+.envelope{box-shadow:0 20px 37px #05071e8c,0 0 55px #ff537128}
+.back{background:linear-gradient(175deg,#59091c,#ae1733 73%);box-shadow:inset 0 0 5px 1px #f35c6e}
+.pocket{filter:drop-shadow(0 -2px 4px #50031f66)}
+.lid{filter:drop-shadow(0 4px 5px #46081978)}
+.seal{width:36%;left:32%;top:54%;filter:drop-shadow(0 4px 4px #3c041acc)}
+.pulse{width:25%;top:54%}
+.pulse::after,.pulse::before{box-shadow:0 0 12px #ffcc77,inset 0 0 6px #fff7c6;border-width:1px}
+.shine::after{opacity:.56}
+@keyframes ring{0%{transform:scale(.8);opacity:0}17%{opacity:.76}76%,100%{transform:scale(1.7);opacity:0}}
+.message{text-shadow:0 2px 10px #0a1129}
+.words p{max-width:15em}
+.words h2{font-size:clamp(2.8rem,min(5.3vw,7.9vh),5.2rem)}
+#story{width:min(88vw,1170px);gap:6vw}
+#again{position:fixed;top:max(10px,env(safe-area-inset-top));right:max(10px,env(safe-area-inset-right));margin:0}
+.portraits{display:flex;align-items:flex-start;width:min(43vw,63vh,546px)}
+.portraits .prints{flex:0 0 57%;width:auto;--tilt:-6deg;transform:rotate(var(--tilt))}
+.portraits .prints+.prints{margin:29% 0 0 -14%;--tilt:6deg;animation-delay:.26s}
+.portraits .prints::before,.portraits .prints::after{content:none}
+.portraits .prints+.prints .tape{background:repeating-linear-gradient(55deg,#186556 0 11px,#fff5da 11px 18px,#186556 18px 22px,#fff5da 22px 29px)}
+.portraits .prints+.prints svg{color:#186556}
+.enter .portraits .prints{animation-name:lay-print}
+@keyframes lay-print{
+  from{transform:translateY(32px) scale(.85);opacity:0}
+  to{transform:rotate(var(--tilt));opacity:1}
+}
+.photo svg{color:#af1c34}
+@media(max-width:760px){
+  .reading .pendant.left{left:52px}
+  .reading .pendant.right{right:52px}
+}
+@media (max-aspect-ratio:9/10){
+  .salutation .ornament{display:none}
+  #greeting{margin:0 0 .14em;font-size:min(15.2vw,10.45vh,105px)}
+  #greeting span{display:block;font:italic 400 clamp(1.32rem,5.3vw,2.1rem)/1.55 Lora,Georgia,serif;letter-spacing:.03em;margin-bottom:.4em;color:#ffdf9a;text-shadow:0 2px 10px #09122d}
+  .address{font-size:clamp(1.05rem,4.6vw,1.75rem)}
+  #story{width:min(91vw,590px);padding:max(62px,env(safe-area-inset-top)) 0 max(48px,env(safe-area-inset-bottom));gap:clamp(32px,5.4vh,62px)}
+  .words h2{font-size:clamp(2.42rem,min(11vw,6.25vh),4.4rem)}
+  .portraits{width:min(84vw,54vh,558px)}
+  .words p{margin-top:.65em}
+}
+@media (max-height:680px) and (max-aspect-ratio:9/10){
+  #story{padding:52px 0 32px;gap:28px}
+  .portraits{width:min(82vw,49vh)}
+  .words p{margin-top:.45em}
+}
+@media(max-height:540px) and (min-aspect-ratio:9/10){
+  #greeting{font-size:min(9vw,10.5vh)}
+  #story{gap:5vw;width:85vw}
+  .words h2{font-size:clamp(2rem,4.5vw,3rem)}
+}
